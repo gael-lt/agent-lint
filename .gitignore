@@ -161,3 +161,7 @@ tags
 .ionide
 
 # End of https://www.toptal.com/developers/gitignore/api/rust,visualstudiocode,intellij+all,vim,git
+
+# Added by cargo
+
+/target
