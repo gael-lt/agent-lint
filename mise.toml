@@ -1,4 +1,5 @@
 [tools]
 cargo-deny = "0.21.0"
 hk = "2.13.0"
+just = "1.59.0"
 rust = "1.100.0"
